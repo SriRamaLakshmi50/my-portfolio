@@ -103,6 +103,39 @@ body {
   font-weight: bold;
 }
 
+/* PROFILE IMAGE */
+.profile-img {
+  width: 200px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--border);
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* HOME BUTTONS */
+.home-buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 22px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--accent-dark);
+  transform: scale(1.05);
+}
+
 /* ABOUT paragraph */
 #about p {
   max-width: 750px;
@@ -237,6 +270,11 @@ body {
 
   #home h1 {
     font-size: 28px;
+  }
+
+  .profile-img {
+    width: 120px;
+    height: 120px;
   }
 
   .nav-links a {
