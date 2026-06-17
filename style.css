@@ -24,7 +24,7 @@ body {
   padding-top: 80px;
 }
 
-/* NAVBAR */
+/* NAVBAR - DESKTOP */
 .navbar {
   background: var(--nav-footer);
   display: flex;
@@ -40,18 +40,17 @@ body {
 
 .logo {
   color: white;
+  font-size: 26px;
 }
 
 .menu-icon {
   display: none;
-  font-size: 24px;
-  cursor: pointer;
-  color: white;
 }
 
 .nav-links {
   list-style: none;
   display: flex;
+  flex-direction: row;
   gap: 10px;
 }
 
@@ -90,6 +89,7 @@ body {
 /* HOME */
 #home h1 {
   font-size: 36px;
+  line-height: 1.3;
 }
 
 #home span {
@@ -105,8 +105,8 @@ body {
 
 /* PROFILE IMAGE */
 .profile-img {
-  width: 200px;
-  height: 250px;
+  width: 150px;
+  height: 200px;
   border-radius: 50%;
   object-fit: cover;
   border: 4px solid var(--border);
@@ -136,7 +136,7 @@ body {
   transform: scale(1.05);
 }
 
-/* ABOUT paragraph */
+/* ABOUT */
 #about p {
   max-width: 750px;
   margin: 20px auto;
@@ -239,27 +239,74 @@ body {
   padding: 15px;
 }
 
-/* MOBILE RESPONSIVE */
+/* MOBILE VIEW - LEFT SIDE VERTICAL NAVBAR */
 @media (max-width: 768px) {
-  .menu-icon {
-    display: block;
+
+  body {
+    padding-top: 0;
+    padding-left: 95px;
+  }
+
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 95px;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px 8px;
+  }
+
+  .logo {
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+    line-height: 1.2;
   }
 
   .nav-links {
-    display: none;
+    display: flex;
     flex-direction: column;
+    gap: 12px;
     width: 100%;
-    text-align: center;
-    margin-top: 10px;
-    background-color: var(--nav-footer);
+    align-items: center;
   }
 
   .nav-links li {
-    margin: 10px 0;
+    width: 100%;
   }
 
-  .nav-links.show {
-    display: flex;
+  .nav-links a {
+    width: 100%;
+    padding: 8px 4px;
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .section {
+    padding: 45px 18px;
+  }
+
+  #home h1 {
+    font-size: 24px;
+    line-height: 1.4;
+  }
+
+  #home p {
+    font-size: 16px;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 200px;
+  }
+
+  #about p {
+    max-width: 100%;
+    font-size: 15px;
+    text-align: center;
   }
 
   .skills-container,
@@ -268,16 +315,14 @@ body {
     align-items: center;
   }
 
-  #home h1 {
-    font-size: 28px;
-  }
-
-  .profile-img {
-    width: 120px;
-    height: 120px;
-  }
-
-  .nav-links a {
+  .skill-box,
+  .project-card {
     width: 100%;
+    max-width: 320px;
+  }
+
+  .btn {
+    padding: 9px 18px;
+    font-size: 14px;
   }
 }
