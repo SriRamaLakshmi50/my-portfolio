@@ -263,28 +263,30 @@ body {
   }
 
   .nav-links {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-    margin-top: 15px;
-    gap: 8px;
-  }
+  display: none !important;
+  flex-direction: column;
+  position: absolute;
+  top: 65px;
+  right: 18px;
+  width: 165px;
+  background: var(--nav-footer);
+  border-radius: 8px;
+  padding: 6px;
+  gap: 2px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
 
-  .nav-links.show {
-    display: flex;
-  }
+.nav-links.show {
+  display: flex !important;
+}
 
-  .nav-links li {
-    width: 100%;
-    list-style: none;
-  }
-
-  .nav-links a {
-    width: 100%;
-    padding: 10px;
-    border-radius: 8px;
-    text-align: center;
-  }
+.nav-links a {
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 14px;
+  text-align: center;
+  border-radius: 5px;
+}
 
   .section {
     padding: 45px 20px;
